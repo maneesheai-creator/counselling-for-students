@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// 👇 Use the exact name of your GitHub repo here
+// Replace with your repo name exactly
 export default defineConfig({
-  base: '/counselling-for-students/',
   plugins: [react()],
+  base: '/counselling-for-students/',
 })
