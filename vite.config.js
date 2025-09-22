@@ -1,10 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vitejs.dev/config/
+// 👇 Use the exact name of your GitHub repo here
 export default defineConfig({
+  base: '/counselling-for-students/',
   plugins: [react()],
-  server: {
-    port: 5173
-  }
 })
